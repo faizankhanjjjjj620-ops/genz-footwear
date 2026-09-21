@@ -1,0 +1,6 @@
+{
+  "name": "Genz Footwear",
+  "description": "Modern and mobile-friendly footwear online store in Pakistan featuring streetwear sneakers, loafers, boots, and instant WhatsApp ordering with Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
